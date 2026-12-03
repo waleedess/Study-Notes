@@ -60,5 +60,17 @@
 # Dates
 ---
 
-- `time()` => Gets a timestamp
+- `time()` => Gets a Unix timestamp
+	- `microtime(true)` => Returns it in float with microseconds
+	- `microtime()` => Returns it in string
+	- `hrtimre(true)` => Extension that can bring resolution up to nanoseconds
+
 - `date(FORMAT, time())` => Converts it intro human-readable
+	- `gmdate(FORMAT, STAMP)` => Format a GMT/UTC date
+	- `strftime` => Format a local time/date according to locale settings
+
+- `sleep()` => Introduce delay => ==🔴Blind SQLi==
+	- `usleep()` => In microseconds
+	- `time_nanosleep(SECS, NSECS)`, `time_sleep_until(STAMP)`
+
+- `strtotime()`
