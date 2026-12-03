@@ -73,4 +73,7 @@
 	- `usleep()` => In microseconds
 	- `time_nanosleep(SECS, NSECS)`, `time_sleep_until(STAMP)`
 
-- `strtotime()`
+- `strtotime()` => Parse about any English textual datetime description into a Unix timestamp
+	- `date_parse()` => Returns **assc. array** given date/time
+
+- ``
