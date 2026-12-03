@@ -59,3 +59,6 @@
 
 # Dates
 ---
+
+- `time()` => Gets a timestamp
+- `date(FORMAT, time())` => Converts it intro human-readable
