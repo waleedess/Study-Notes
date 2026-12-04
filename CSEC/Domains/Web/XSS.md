@@ -15,7 +15,10 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 > Differ in how the payload travels before it gets delivered to the victim user
 
 1. Reflected
-	- User input returned without being stored in any database but only processed server-side and returned to user
+	- User input returned without being stored in any database but only processed server-side and returned to user and only embedded in their version of the page only
+	- Map: Code -> Version of Page -> User
+	- Victim Interaction: Click on the malicious links of script-embedded page
+	- Victim Range: Only users who opens the exact malicious link
 2. ==🔴Stored==
 	- Input is permanently stored on a server and retrieved/rendered unsafely
 	- Map: Code -> Application server's Database -> Victim User
