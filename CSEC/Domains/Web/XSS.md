@@ -29,7 +29,9 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 	- Hard to detect since no reflection response, but as critical as regular stored 
 	- Victim Range: Less, as admins or so
 4. Mutation - MXSS
-5. Document Object Model - Dom-based XSS
+5. Dom-based XSS
+	- Reflected XSS that targets the DOM directly when a page takes user-supplied data
+	- Does not require server involvement, executes in browser directly when user input modifies the source code of the page
 
 #### Places
 
