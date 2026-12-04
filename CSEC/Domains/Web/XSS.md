@@ -16,6 +16,9 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 
 1. Reflected
 2. Stored
+	- Input is permanently stored on a server and retrieved/rendered unsafely
+	- Map: Code -> Application server's Database -> Victim User
+	- Victim Interaction: ==🔴Least==, View a page & every time a user access the XSS executes in their browser
 3. Mutation - MXSS
 4. Document Object Model - Dom-based XSS
 
