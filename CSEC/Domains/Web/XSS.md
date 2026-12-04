@@ -12,6 +12,7 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 - Client-Side vulnerability
 
 #### Types
+> Differ in how the payload travels before it gets delivered to the victim user
 
 1. Reflected
 2. Stored
