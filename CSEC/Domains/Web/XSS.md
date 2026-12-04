@@ -16,14 +16,14 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 
 1. Reflected
 	- User input returned without being stored in any database but only processed server-side and returned to user and only embedded in their version of the page only
-	- Map: Code -> Version of Page -> User
+	- Map: Code → Server ==reflects== into response → User's browser
 	- Victim Interaction: Click on the malicious links of script-embedded page
 	- Victim Range: Only users who opens the exact malicious link
 2. ==🔴Stored==
 	- Input is permanently stored on a server and retrieved/rendered unsafely
-	- Map: Code -> Application server's Database -> Victim User
+	- Map: Code -> Application server's ==Database== -> Victim User
 	- Victim Interaction: ==🔴Least==, View a page & every time a user access the XSS executes in their browser
-	- Victim Range: ==🔴Any viewer== 
+	- Victim Range: ==🔴Any visitor== 
 3. Blind 
 	- Stored XSS that is executed in another part of the application e.g. sending message to support staff. Not being sanitized in rendering to admin's page with same least victim interaction needed
 	- Hard to detect since no reflection response, but as critical as regular stored 
