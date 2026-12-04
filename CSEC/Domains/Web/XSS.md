@@ -15,12 +15,17 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 > Differ in how the payload travels before it gets delivered to the victim user
 
 1. Reflected
-2. Stored
+2. ==🔴Stored==
 	- Input is permanently stored on a server and retrieved/rendered unsafely
 	- Map: Code -> Application server's Database -> Victim User
 	- Victim Interaction: ==🔴Least==, View a page & every time a user access the XSS executes in their browser
-3. Mutation - MXSS
-4. Document Object Model - Dom-based XSS
+	- Victim Range: ==🔴Any viewer== 
+3. Blind 
+	- Stored XSS that is executed in another part of the application e.g. sending message to support staff. Not being sanitized in rendering to admin's page with same least victim interaction needed
+	- Hard to detect since no reflection response, but as critical as regular stored 
+	- Victim Range: Less, as admins or so
+4. Mutation - MXSS
+5. Document Object Model - Dom-based XSS
 
 #### Places
 
