@@ -19,19 +19,24 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 	- Map: Code → Server ==reflects== into response → User's browser
 	- Victim Interaction: Click on the malicious links of script-embedded page
 	- Victim Range: Only users who opens the exact malicious link
+
 2. ==🔴Stored==
 	- Input is permanently stored on a server and retrieved/rendered unsafely
 	- Map: Code -> Application server's ==Database== -> Victim User
 	- Victim Interaction: ==🔴Least==, View a page & every time a user access the XSS executes in their browser
 	- Victim Range: ==🔴Any visitor== 
+
 3. Blind 
 	- Stored XSS that is executed in another part of the application e.g. sending message to support staff. Not being sanitized in rendering to admin's page with same least victim interaction needed
 	- Hard to detect since no reflection response, but as critical as regular stored 
 	- Victim Range: Less, as admins or so
-4. Mutation - MXSS
-5. Dom-based XSS
+
+4. Dom-based XSS
 	- Reflected XSS that targets the DOM directly when a page takes user-supplied data
 	- Does not require server involvement, executes in browser directly when user input modifies the source code of the page
+
+5. Mutation - MXSS
+6. Self XSS
 
 #### Places
 
