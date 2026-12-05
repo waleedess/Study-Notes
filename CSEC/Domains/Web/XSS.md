@@ -36,7 +36,16 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 	- Does not require server involvement, executes in browser directly when user input modifies the source code of the page
 
 5. Mutation - MXSS
+	- Payload looks safe/sanitized at input, but the browser's HTML parser rewrites it into something dangerous when the DOM re-parses already-inserted content (e.g. via `innerHTML`)
+	- Map: Code → Sanitizer passes it as safe → Browser's own parsing/serialization mutates it → Executes
+	- Victim Interaction: Least, same as Stored, since it fires on normal render
+	- Victim Range: Any visitor; bypasses sanitizers that only check input, not re-parsed output
+
 6. Self XSS
+	- Victim is tricked into pasting/executing the malicious payload themselves (e.g. into their own browser console or search bar), not an actual app vulnerability
+	- Map: Attacker's social engineering → Victim's own action → Victim's own browser
+	- Victim Interaction: Most, victim must actively paste/run the payload
+	- Victim Range: One, only the person who pastes it; not exploitable against anyone else
 
 #### Places
 
