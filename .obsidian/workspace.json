@@ -11,12 +11,14 @@
             "id": "5a03cb9bf7db8976",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/2 2026-12-08 21.20.57.excalidraw.md"
+                "file": "Awakening from the meaning crisis/2.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "2 2026-12-08 21.20.57.excalidraw"
+              "icon": "lucide-file",
+              "title": "2"
             }
           }
         ]
@@ -81,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "552829f336158739",
@@ -191,8 +192,9 @@
   },
   "active": "5a03cb9bf7db8976",
   "lastOpenFiles": [
+    "Excalidraw/Drawing 2026-12-08 21.22.57.excalidraw.md",
+    "Awakening from the meaning crisis/2 2026-12-08 21.20.57.excalidraw.md",
     "Awakening from the meaning crisis/2.md",
-    "Excalidraw/2 2026-12-08 21.20.57.excalidraw.md",
     "Excalidraw",
     "Awakening from the meaning crisis/1.md",
     "CSEC/Domains/Web/XSS.md",
@@ -231,7 +233,6 @@
     "file:W:/UNI/Probability/Probability and Statistics for Engineers and Scientists 9th Edition by Rorald Walpole.pdf",
     "CSEC/Domains/Web/APIs/SOAP APIs.md",
     "CSEC/Domains/Web/APIs/GraphQL APIs.md",
-    "CSEC/Domains/Web/APIs/RESTful APIs.md",
     "Programming/SWE",
     "Programming/Scripting",
     "Programming/Web/Untitled",
