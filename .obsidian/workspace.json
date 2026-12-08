@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CSEC/Domains/Web/XSS.md",
+                "file": "Awakening from the meaning crisis/2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "XSS"
+              "title": "2"
             }
           }
         ]
@@ -192,8 +192,10 @@
   },
   "active": "5a03cb9bf7db8976",
   "lastOpenFiles": [
+    "Awakening from the meaning crisis/1.md",
+    "Awakening from the meaning crisis/2.md",
     "CSEC/Domains/Web/XSS.md",
-    "CSEC/Domains/Web/XSS.md",
+    "Awakening from the meaning crisis",
     "CSEC/Tools/Burp Suite.md",
     "CSEC/Tools/Tools Map.canvas",
     "Books/Cybersecurity/Bug Bounty Bootcamp.md",
@@ -230,7 +232,6 @@
     "CSEC/Domains/Web/APIs/GraphQL APIs.md",
     "CSEC/Domains/Web/APIs/RESTful APIs.md",
     "Programming/DB/SQL.md",
-    "Programming/Scripting/Bash.md",
     "Programming/SWE",
     "Programming/Scripting",
     "Programming/Web/Untitled",
@@ -238,7 +239,6 @@
     "CSEC/Domains/Web/APIs",
     "CSEC/Domains/Web/Recon/Active",
     "CSEC/Tools/Web",
-    "CSEC/Tools",
     "Untitled.canvas"
   ]
 }
