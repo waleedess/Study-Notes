@@ -11,12 +11,14 @@
             "id": "39cc9c329f35b9a0",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Awakening from the meaning crisis/2.md"
+                "file": "Awakening from the meaning crisis/2s.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "2"
+              "icon": "lucide-file",
+              "title": "2s"
             }
           }
         ]
@@ -81,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "552829f336158739",
@@ -189,10 +190,49 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
+  "floating": {
+    "id": "2f639477d012e9f4",
+    "type": "floating",
+    "children": [
+      {
+        "id": "710f1c11ef7a68d4",
+        "type": "window",
+        "children": [
+          {
+            "id": "9d4315f1b9646031",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "71df680876afc1a7",
+                "type": "leaf",
+                "state": {
+                  "type": "excalidraw",
+                  "state": {
+                    "file": "Awakening from the meaning crisis/2.md"
+                  },
+                  "icon": "excalidraw-icon",
+                  "title": "2"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 26,
+        "y": 120,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
   "active": "39cc9c329f35b9a0",
   "lastOpenFiles": [
-    "Awakening from the meaning crisis/1.md",
     "Awakening from the meaning crisis/2.md",
+    "Awakening from the meaning crisis/2s.md",
+    "Awakening from the meaning crisis/Untitled.canvas",
+    "Awakening from the meaning crisis/1.md",
     "Excalidraw/2.excalidraw.md",
     "Excalidraw/Drawing 2026-12-08 21.22.57.excalidraw.md",
     "Awakening from the meaning crisis/2 2026-12-08 21.20.57.excalidraw.md",
@@ -229,7 +269,6 @@
     "SS/Pasted image 20261021155846.png",
     "Pasted image 20261021155705.png",
     "Programming/Web/HTML.md",
-    "Uni/Web Dev/Labs.md",
     "file:W:/UNI/Probability/Probability and Statistics for Engineers and Scientists 9th Edition by Rorald Walpole.pdf",
     "Programming/SWE",
     "Programming/Scripting",
