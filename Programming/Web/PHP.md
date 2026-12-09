@@ -107,3 +107,8 @@
 - **`REQUEST_TIME` and `REQUEST_TIME_FLOAT`:** These record when the request started. They're handy for logging and timing, but like `time()`, they're predictable and shouldn't be used as secrets.
 - **`HTTPS`:** This is set when the connection uses TLS. If it's missing behind a proxy, check for `HTTP_X_FORWARDED_PROTO` instead, but only trust it from known proxies.
 - **Exposure through `phpinfo()`:** Calling `phpinfo()` on a live site dumps all of `$_SERVER` along with the full configuration, so it's a common information disclosure finding.
+
+
+### `$_GET`
+
+- 
