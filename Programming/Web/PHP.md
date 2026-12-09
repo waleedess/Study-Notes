@@ -97,4 +97,13 @@
 
 ### `$_SERVER`
 
-- 
+- **Client-controlled values:** Anything that starts with `HTTP_` comes from request headers the client sends, so the client can set it to anything. `HTTP_USER_AGENT`, `HTTP_REFERER`, and `HTTP_COOKIE` all fall into this group.
+- **`HTTP_HOST` and `SERVER_NAME`:** These often come from the Host header. Apps that build absolute URLs from them, such as password reset links, can be exploited through host header injection.
+- **`REMOTE_ADDR`:** This is the IP address of the TCP connection, so headers can't spoof it. It's the only trustworthy client address unless a reverse proxy is in front of the app.
+- **`HTTP_X_FORWARDED_FOR` and similar headers:** Clients can forge these, so an IP allow-list, rate limit, or access check that trusts them can be bypassed. They should only be trusted when they come from a known proxy.
+- **`PHP_SELF`, `SCRIPT_NAME`, and `REQUEST_URI`:** These reflect the requested path. If you echo them into HTML without escaping, they become reflected XSS vectors. `<form action="<?= $_SERVER['PHP_SELF'] ?>">` is a common example.
+- **`QUERY_STRING` and `REQUEST_METHOD`:** These show how the request arrived and are useful when reviewing how input is handled, but they don't need to be trusted for any decision.
+- **`DOCUMENT_ROOT`, `SCRIPT_FILENAME`, and `SERVER_SOFTWARE`:** These reveal the server's filesystem layout and software versions. That's useful information for attackers, so applications shouldn't display it to users.
+- **`REQUEST_TIME` and `REQUEST_TIME_FLOAT`:** These record when the request started. They're handy for logging and timing, but like `time()`, they're predictable and shouldn't be used as secrets.
+- **`HTTPS`:** This is set when the connection uses TLS. If it's missing behind a proxy, check for `HTTP_X_FORWARDED_PROTO` instead, but only trust it from known proxies.
+- **Exposure through `phpinfo()`:** Calling `phpinfo()` on a live site dumps all of `$_SERVER` along with the full configuration, so it's a common information disclosure finding.
