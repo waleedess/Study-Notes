@@ -35,7 +35,7 @@
 	- Two kinds of patterns:
 		1. Correlational (e.g. wedding size and marriage length; piracy down, greenhouse gases up)
 		2. Causal
-	- Goal: train implicit learning to catch causal patterns, not merely correlational ones
+	- Goal: train implicit learning to **catch causal patterns, not merely correlational ones**
 	- Can't do this by consciously hunting for rules (performance gets worse)
 	- Instead set up the context explicitly, the way science does:
 		clear information, tightly coupled feedback, failure matters
