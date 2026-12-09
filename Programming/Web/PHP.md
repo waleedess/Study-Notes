@@ -92,4 +92,5 @@
 	> Inode is the filesystem structure that stores a file's metadata
 
 # Superglobals
+> Basic syntax: `$_UPPERCASE`
 ---
