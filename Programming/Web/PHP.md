@@ -111,4 +111,20 @@
 
 ### `$_GET`
 
-- 
+- **Always attacker-controlled:** Anyone can edit the URL, so every value must be treated as untrusted input.
+- **Values are strings or arrays:** `?id=5` gives the string `"5"`, not an integer. `?id[]=1&id[]=2` gives an array, which can break code that expects a string and cause type confusion or errors.
+- **Name conversion:** PHP replaces dots and spaces in parameter names with underscores, so `?user.name=x` becomes `$_GET['user_name']`. This can cause collisions with other parameters.
+- **Duplicate keys:** When a parameter appears more than once, the last value wins. This matters when a WAF or proxy inspects the first occurrence but the app uses the last.
+- **SQL injection:** Concatenating `$_GET` values into queries is a classic source of SQL injection. Use prepared statements with bound parameters.
+- **Reflected XSS:** Echoing values like `$_GET['name']` into HTML without escaping lets an attacker craft a link that runs script in the victim's browser. Use `htmlspecialchars()` with the right context.
+- **Path traversal and file inclusion:** Passing `$_GET` values to `include`, `require`, `file_get_contents`, or `readfile` can allow `../` traversal or local/remote file inclusion. Use an allowlist of permitted files.
+- **Open redirects:** Redirecting to `$_GET['next']` or `$_GET['url']` without validation lets attackers send victims to phishing sites. Compare against an allowlist of internal paths.
+- **SSRF:** If a parameter supplies a URL the server fetches, attackers can point it at internal services or cloud metadata endpoints.
+- **IDOR:** Parameters like `?invoice_id=1042` often map directly to database records. Without an authorization check, changing the number can expose other users' data.
+- **State changes via GET:** Actions like `?action=delete&id=7` can be triggered by a simple link or image tag, which makes them vulnerable to CSRF. State-changing requests should use POST with a CSRF token.
+- **Leakage:** Query strings get written to server and proxy logs, saved in browser history, and sent in the `Referer` header to third-party sites. Don't put session tokens, passwords, or reset codes in the URL.
+- **Safer handling:** Use `filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT)` or cast with `(int)`, check that the value is an expected string and not an array, and reject anything outside the allowed format.
+- **`$_REQUEST`:** This merges `$_GET`, `$_POST`, and `$_COOKIE`, depending on the `request_order` setting. Mixing sources this way makes it unclear where input came from, so prefer the specific superglobal.
+  
+
+### `$_POST`
