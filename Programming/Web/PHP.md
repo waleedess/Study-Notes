@@ -94,3 +94,7 @@
 # Superglobals
 > Basic syntax: `$_UPPERCASE`
 ---
+
+### `$_SERVER`
+
+- 
