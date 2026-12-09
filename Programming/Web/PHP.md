@@ -81,7 +81,7 @@
 		- Used to get from one date/time to another. **Not always vice versa**
 
 - **`mt_srand()` and `srand()` seeded with `time()`** make the output of `mt_rand()` and `rand()` predictable. Seeding a PRNG with the current time is a classic weakness, and the seed can be recovered by guessing the time window. Secure code uses `random_bytes()` or `random_int()` instead.
-	- `mt_rand()` => returns a random integer using mersenne twister algorithm. **Not cryptographically secure**
+	- `mt_rand()` => returns a random integer using Mersenne Twister algorithm. **Not cryptographically secure**
 		- `rand()` => is an alias for `mt_rand()`
 	- `mt_srand()` => sets the seed for that algorithm. given the same seed, it always produces the same sequence of numbers
 		- `srand()` => is an alias for `mt_srand()`
@@ -90,3 +90,6 @@
 	- `filemtime()` => The last timestamp the given file was being written to.
 	- `filectime()` => The last timestamp file's inode was changed
 	> Inode is the filesystem structure that stores a file's metadata
+
+# Superglobals
+---
