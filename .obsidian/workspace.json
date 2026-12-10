@@ -27,10 +27,10 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Programming/Web/PHPLearningMindMap.md"
+                "file": "Programming/Web/CurrentLearningMindMap.md"
               },
               "icon": "excalidraw-icon",
-              "title": "PHPLearningMindMap"
+              "title": "CurrentLearningMindMap"
             }
           }
         ]
@@ -205,7 +205,7 @@
   },
   "active": "39cc9c329f35b9a0",
   "lastOpenFiles": [
-    "Programming/Web/PHPLearningMindMap.md",
+    "Programming/Web/CurrentLearningMindMap.md",
     "Programming/Web/PHP.md",
     "CSEC/Domains/Web/HTTP Methods & Sessions.md",
     "CSEC/Domains/Web/XSS.md",
