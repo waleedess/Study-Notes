@@ -35,7 +35,8 @@
 # Sessions & Cookies
 ---
 
-| Sessions           | Cookies           |
-| ------------------ | ----------------- |
-| Server-side stored | Browser stored    |
-|                    | Manages session,  |
+| Sessions           | Cookies                                     |
+| ------------------ | ------------------------------------------- |
+| Server-side stored | Browser stored                              |
+|                    | Manages session, Personalization & Tracking |
+|                    | Easily manipulated by hackers               |
