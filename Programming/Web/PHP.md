@@ -138,3 +138,26 @@
 - **Type juggling:** Comparing values with loose operators (`==`) can cause unexpected matches, for example when a password field is sent as an array and compared in a way that behaves unexpectedly. Use strict comparison (`===`) and check types first.
 - **Logging and storage:** Passwords and tokens sent through `$_POST` shouldn't be written to logs or error messages.
 - **Safer handling:** Use `filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL)`, check that each value is a string, and reject unexpected keys.
+  
+  
+### `$_SESSION` 
+
+- It's populated only after `session_start()`.
+- **How it links to the client:** The browser sends a session ID, usually in a `PHPSESSID` cookie, and PHP uses it to load that user's session data from the server.
+- **The data is server-side:** Users can't edit `$_SESSION` directly, but they can try to take over the session ID, which is the same as taking over the session.
+- **Session fixation:** If an attacker sets a known session ID in the victim's browser before login, the attacker can use that ID afterward. Call `session_regenerate_id(true)` on login and privilege changes.
+- **Session hijacking:** Stolen IDs from XSS, network sniffing over HTTP, or leaked logs give full access to the account. Use HTTPS and set `session.cookie_secure`.
+- **Cookie flags:** Set `session.cookie_httponly` so JavaScript can't read the cookie, and `session.cookie_samesite` to `Lax` or `Strict` to reduce CSRF. These are set in `php.ini` or with `session_set_cookie_params()`.
+- **URL-based session IDs:** `session.use_only_cookies` should be enabled, and `session.use_trans_sid` should be off. Otherwise IDs end up in URLs, logs, and `Referer` headers.
+- **Strict mode:** `session.use_strict_mode` rejects session IDs that the server didn't create, which blocks many fixation attempts.
+- **CSRF:** Browsers attach the session cookie to cross-site form submissions, so state-changing requests still need a CSRF token stored in `$_SESSION`.
+- **Logout:** Clear the data with `$_SESSION = []`, call `session_destroy()`, and expire the cookie. Otherwise a stolen ID may stay valid.
+- **Timeouts:** `session.gc_maxlifetime` controls how long idle session data is kept. Store a login timestamp in `$_SESSION` to enforce absolute lifetimes too.
+- **Storage location:** By default, session files go to `session.save_path`. On shared hosting, a world-readable path lets other sites on the same server read or write session files.
+- **Trusting session values:** Authorization checks like `$_SESSION['role'] === 'admin'` are only as good as the code that sets them. If user input ever flows into `$_SESSION` unvalidated, attackers can set fields they shouldn't.
+- **Serialization:** Session data is serialized to storage. Mismatched `session.serialize_handler` settings or unsafe `unserialize()` use can lead to object injection.
+- **Locking:** PHP's default file-based sessions lock the file during a request, so concurrent requests from the same user run one at a time. This is a performance issue, but it can matter when testing race conditions.
+- **Safer handling:** Regenerate IDs on login, enable strict mode and cookie flags, use HTTPS, expire sessions on logout and timeout, and never store secrets in `$_SESSION` that the client shouldn't see on the server.
+  
+
+### `$_COOKIES`
