@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "MySQL"
             }
+          },
+          {
+            "id": "989e4e14bb6062ff",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-10 21.47.12.excalidraw"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -191,10 +204,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "feca181143a4c40b",
+  "active": "989e4e14bb6062ff",
   "lastOpenFiles": [
-    "Programming/DB/SQL.md",
     "Programming/DB/MySQL.md",
+    "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
+    "Programming/DB/SQL.md",
     "Programming/Web/CurrentLearningMindMap.md",
     "Programming/Web/PHP.md",
     "Awakening from the meaning crisis/Drawing 2026-12-09 17.12.47.excalidraw.md",
@@ -224,7 +238,6 @@
     "Uni/Web Dev/Lectures.md",
     "Books/Life/The Tools.md",
     "Books/Life",
-    "Books/Cybersecurity/Hacking APIs.md",
     "Pasted image 20261022204118.png",
     "Pasted image 20261022203715.png",
     "Pasted image 20261022144337.png",
