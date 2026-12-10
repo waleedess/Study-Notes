@@ -95,7 +95,7 @@
 > Basic syntax: `$_UPPERCASE`
 ---
 
-### `$_SERVER`
+#### `$_SERVER`
 
 - **Client-controlled values:** Anything that starts with `HTTP_` comes from request headers the client sends, so the client can set it to anything. `HTTP_USER_AGENT`, `HTTP_REFERER`, and `HTTP_COOKIE` all fall into this group.
 - **`HTTP_HOST` and `SERVER_NAME`:** These often come from the Host header. Apps that build absolute URLs from them, such as password reset links, can be exploited through host header injection.
@@ -109,7 +109,7 @@
 - **Exposure through `phpinfo()`:** Calling `phpinfo()` on a live site dumps all of `$_SERVER` along with the full configuration, so it's a common information disclosure finding.
 
 
-### `$_GET`
+#### `$_GET`
 
 - **Always attacker-controlled:** Anyone can edit the URL, so every value must be treated as untrusted input.
 - **Values are strings or arrays:** `?id=5` gives the string `"5"`, not an integer. `?id[]=1&id[]=2` gives an array, which can break code that expects a string and cause type confusion or errors.
@@ -127,7 +127,7 @@
 - **`$_REQUEST`:** This merges `$_GET`, `$_POST`, and `$_COOKIE`, depending on the `request_order` setting. Mixing sources this way makes it unclear where input came from, so prefer the specific superglobal.
   
 
-### `$_POST`
+#### `$_POST`
 
 - **Always attacker-controlled:** The body can be crafted with any tool, so every value needs validation and escaping.
 - **Body size and format:** Values arrive as strings, or as arrays for names like `items[]`. PHP only parses bodies with recognized content types (`application/x-www-form-urlencoded` and `multipart/form-data`). JSON bodies don't populate `$_POST`, so apps that read `php://input` directly bypass this parsing.
@@ -140,7 +140,7 @@
 - **Safer handling:** Use `filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL)`, check that each value is a string, and reject unexpected keys.
   
   
-### `$_SESSION` 
+#### `$_SESSION` 
 
 - It's populated only after `session_start()`.
 - **How it links to the client:** The browser sends a session ID, usually in a `PHPSESSID` cookie, and PHP uses it to load that user's session data from the server.
@@ -160,7 +160,7 @@
 - **Safer handling:** Regenerate IDs on login, enable strict mode and cookie flags, use HTTPS, expire sessions on logout and timeout, and never store secrets in `$_SESSION` that the client shouldn't see on the server.
   
 
-### `$_COOKIES`
+#### `$_COOKIES`
 
 - It's read-only in this sense: the server sets cookies with `setcookie()`, but the client can send anything it wants.
 - **Always attacker-controlled:** Any cookie value can be edited in the browser or in Burp, so treat every value as untrusted, including ones your app set earlier.
