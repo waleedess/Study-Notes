@@ -89,6 +89,11 @@
     - `false` ignores section names and merges the settings into one array, where a repeated key overwrites the earlier value.
 - It runs when execution reaches that line.
 - It treats the file as data and doesn't run it as PHP code, unlike `require` and `include`.
+- `php.ini`
+	- PHP's main settings file, also written in INI format.
+	- PHP reads it automatically at startup, so you don't need `parse_ini_file` to apply it.
+	- Its settings control how PHP behaves. For example, `variables_order` decides which superglobals are filled when a script starts, such as `$_GET` (`G`) and `$_POST` (`P`).
+		- If a letter is missing, PHP doesn't fill that array.
 - On failure, it returns `false`. A missing file also causes a warning, but the script continues.
 - JSON or YAML can be used as alternatives. Like INI, they are read as data and not run as PHP code
 
