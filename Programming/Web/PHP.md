@@ -81,11 +81,11 @@
 
 ### `parse_ini_file(.ini,true);`
 
-- Reads `.ini` from the current file's folder and turns its settings into a PHP array.
-	- The file is read immediately when execution reaches that line
-- The `true` keeps the **sections** (`[name]`), giving a nested array. Without it, the section names are dropped and the settings are merged into one flat array.
-- It treats the file as **data**. Unlike `require`, it doesn't run it as PHP code.
-- If the file can't be read, it shows a **warning**, returns `false`, and the script continues.
+- Reads `config.ini` from the current file's folder and returns its settings as a PHP array.
+    - The file is read immediately when execution reaches that line.
+- `true` keeps the sections (`[name]`), giving a nested array. Without it, section names are dropped and the settings are merged into one flat array, where a repeated key overwrites the earlier value.
+- It treats the file as data. Unlike `require`, it doesn't run it as PHP code.
+- If the file can't be read, it shows a warning, returns `false`, and the script continues.
 
 # Dates
 ---
