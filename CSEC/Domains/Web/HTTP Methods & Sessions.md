@@ -35,7 +35,7 @@
 # Sessions & Cookies
 ---
 
-| Sessions           | Cookies        |
-| ------------------ | -------------- |
-| Server-side stored | Browser stored |
-|                    |                |
+| Sessions           | Cookies           |
+| ------------------ | ----------------- |
+| Server-side stored | Browser stored    |
+|                    | Manages session,  |
