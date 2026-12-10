@@ -11,12 +11,14 @@
             "id": "39cc9c329f35b9a0",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Programming/Web/CurrentLearningMindMap.md"
+                "file": "Programming/Web/PHP.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "CurrentLearningMindMap"
+              "icon": "lucide-file",
+              "title": "PHP"
             }
           }
         ]
@@ -191,9 +193,9 @@
   },
   "active": "39cc9c329f35b9a0",
   "lastOpenFiles": [
+    "Programming/Web/CurrentLearningMindMap.md",
     "Programming/Web/PHP.md",
     "Awakening from the meaning crisis/Drawing 2026-12-09 17.12.47.excalidraw.md",
-    "Programming/Web/CurrentLearningMindMap.md",
     "CSEC/Domains/Web/HTTP Methods & Sessions.md",
     "CSEC/Domains/Web/XSS.md",
     "Awakening from the meaning crisis/3.md",
