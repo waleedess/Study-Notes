@@ -31,3 +31,11 @@
 | Client sends a session ID (usually in a cookie) with each request so the server can find its stored data.                                                                               | Each request must contain all the authorization information, such as a key or header                 |
 | Harder to scale: sessions live on the server or in a shared store, so requests may need to reach the same server                                                                        | Easy to scale: any server can handle a request, because no session is stored on one specific server. |
 | **Authentication Examples:** login session cookie                                                                                                                                       | **Authentication Examples:** JWT sent in the Authorization header                                    |
+
+# Sessions & Cookies
+---
+
+| Sessions           | Cookies        |
+| ------------------ | -------------- |
+| Server-side stored | Browser stored |
+|                    |                |
