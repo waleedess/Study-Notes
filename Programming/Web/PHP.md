@@ -56,8 +56,10 @@
 	- Null will be cast to the empty string, i.e. the key `null` will actually be stored under `""`.
 	- Arrays and objects _can not_ be used as keys. Doing so will result in a warning: `Illegal offset type`.
 
-# `require` & `include`
+# `require`, `include` & `ini`
 ---
+
+### `require` & `include`
 
 - Both bring another PHP file's code into the current file and run it.
 	- It runs **immediately, when execution reaches that line**. The rest of the current file continues after it finishes.
@@ -76,6 +78,8 @@
 - `include` shows a **warning** and continues. Use it for optional parts such as a sidebar or footer.
 - `require_once` and `include_once` skip a file that has already been loaded.
 - Letting user input control the path can cause **File Inclusion** vulnerabilities (LFI/RFI).
+
+### `parse_ini_file();`
 
 
 # Dates
