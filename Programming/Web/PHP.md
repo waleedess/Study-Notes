@@ -79,13 +79,22 @@
 - `require_once` and `include_once` skip a file that has already been loaded.
 - Letting user input control the path can cause **File Inclusion** vulnerabilities (LFI/RFI).
 
-### `parse_ini_file(.ini,true);`
+### `parse_ini_file(__DIR__ . "/XXX.ini",true);`
 
-- Reads `config.ini` from the current file's folder and returns its settings as a PHP array.
-    - The file is read immediately when execution reaches that line.
-- `true` keeps the sections (`[name]`), giving a nested array. Without it, section names are dropped and the settings are merged into one flat array, where a repeated key overwrites the earlier value.
-- It treats the file as data. Unlike `require`, it doesn't run it as PHP code.
-- If the file can't be read, it shows a warning, returns `false`, and the script continues.
+- Reads an INI file (plain-text `key = value` settings) and returns its contents as a PHP array.
+    - You can store the array, use one value from it or pass it to a function.
+- `filename` is the path to the file. Using `__DIR__` makes the path start from the current file's folder.
+- `process_sections` is optional and `false` by default.
+    - `true` groups settings by their `[sections]`, giving a nested array.
+    - `false` ignores section names and merges the settings into one array, where a repeated key overwrites the earlier value.
+- It runs when execution reaches that line.
+- It treats the file as data and doesn't run it as PHP code, unlike `require` and `include`.
+- On failure, it returns `false`. A missing file also causes a warning, but the script continues.
+- JSON or YAML can be used as alternatives that cannot contain executable codes as INI
+
+### `$_ENV`
+
+- Can be stored on OS, Webserver or in `.env` file (requires 3rd party package) and i
 
 # Dates
 ---
