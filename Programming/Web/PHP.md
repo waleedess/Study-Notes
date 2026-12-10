@@ -94,6 +94,10 @@
 	- PHP reads it automatically at startup, so you don't need `parse_ini_file` to apply it.
 	- Its settings control how PHP behaves. For example, `variables_order` decides which superglobals are filled when a script starts, such as `$_GET` (`G`) and `$_POST` (`P`).
 		- If a letter is missing, PHP doesn't fill that array.
+	=> `; php.ini`
+		`variables_order = "GPCS"`
+		`display_errors = Off`
+		-> Can handle GET,POST,
 - On failure, it returns `false`. A missing file also causes a warning, but the script continues.
 - JSON or YAML can be used as alternatives. Like INI, they are read as data and not run as PHP code
 
