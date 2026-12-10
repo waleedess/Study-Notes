@@ -56,7 +56,7 @@
 	- Null will be cast to the empty string, i.e. the key `null` will actually be stored under `""`.
 	- Arrays and objects _can not_ be used as keys. Doing so will result in a warning: `Illegal offset type`.
 
-# `require`, `include` & `ini`
+# Storing Configs
 ---
 
 ### `require` & `include`
@@ -79,8 +79,13 @@
 - `require_once` and `include_once` skip a file that has already been loaded.
 - Letting user input control the path can cause **File Inclusion** vulnerabilities (LFI/RFI).
 
-### `parse_ini_file();`
+### `parse_ini_file(.ini,true);`
 
+- Reads `.ini` from the current file's folder and turns its settings into a PHP array.
+	- The file is read immediately when execution reaches that line
+- The `true` keeps the **sections** (`[name]`), giving a nested array. Without it, the section names are dropped and the settings are merged into one flat array.
+- It treats the file as **data**. Unlike `require`, it doesn't run it as PHP code.
+- If the file can't be read, it shows a **warning**, returns `false`, and the script continues.
 
 # Dates
 ---
