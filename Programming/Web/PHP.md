@@ -246,3 +246,21 @@
 - **Differences from `$_SERVER`:** `$_SERVER` also includes environment variables, but it adds request data, so headers and paths are mixed in with server configuration.
 - **Safer handling:** Store secrets in the environment rather than in code, keep `.env` outside the web root, disable `phpinfo()` and debug output on production, and don't pass environment values into shell commands.
 
+### `$_FILES`
+
+- `$_FILES` is a nested associative array describing files uploaded through a form with `enctype="multipart/form-data"`. The top level is keyed by the form field name.
+- **Structure:** Each entry has five keys: `name` (the original filename from the client), `type` (the MIME type the client claims), `tmp_name` (the temporary path on the server), `error` (an `UPLOAD_ERR_*` code), and `size` (bytes). For multiple files, the field name is `files[]`, and each key holds an array.
+- **Always attacker-controlled:** The filename, the MIME type, and the content are all supplied by the client. None of them should be trusted.
+- **`type` is not validation:** The `type` value is just the header the browser sent. Attackers can set it to `image/png` for any file. Check the real content with `finfo_file($f['tmp_name'], FILEINFO_MIME_TYPE)` or an image library.
+- **Filename handling:** `name` can contain path segments or dangerous characters. Don't use it on disk as-is. Generate a random name, such as `bin2hex(random_bytes(16))`, and store the original name in a database if you need it.
+- **Dangerous extensions:** Uploading `shell.php`, or a variant like `.phtml`, `.phar`, or `.php5`, into a web-accessible directory can give remote code execution. Double extensions such as `shell.php.jpg` can also be executed on misconfigured Apache or nginx setups.
+- **Storage location:** Save files outside the web root when possible. If they must be served from it, disable script execution in that directory, for example with `php_flag engine off` or an nginx rule that doesn't pass `.php` to PHP.
+- **Moving files:** Use `move_uploaded_file()` to move the temporary file. Check its return value, and never use `rename()` or `copy()` on `tmp_name`, because `move_uploaded_file()` verifies the file came from an upload.
+- **Error codes:** `error` must be checked before anything else. `UPLOAD_ERR_OK` is `0`. Other values mean the upload failed, was partial, or exceeded `upload_max_filesize`, and `tmp_name` may be empty or unusable.
+- **Size limits:** `upload_max_filesize` and `post_max_size` in `php.ini` cap uploads. A `MAX_FILE_SIZE` hidden field is only a client-side hint, so enforce the limit with `size` on the server.
+- **Content tricks:** A file can be valid as an image and still contain PHP code, which is a polyglot. Re-encoding images with GD or Imagick removes most of that payload.
+- **SVG and HTML:** Uploaded SVG or HTML files can run JavaScript when opened on your domain, which leads to stored XSS. Serve user uploads from a separate domain or force `Content-Disposition: attachment`.
+- **Archives and resource abuse:** Zip bombs and nested archives can exhaust disk or memory. Limit extraction size and file counts, and don't extract archives into web-accessible paths without checks.
+- **Path traversal:** Filenames like `../../index.php` are dangerous if the app builds paths from `name`. Always use the generated name.
+- **Temporary files:** PHP deletes `tmp_name` at the end of the request, so if you don't move or process the file during the request, it's gone.
+- **Safer handling:** Check `error`, enforce `size`, verify the real content type, rename to a random name, store outside the web root, use `move_uploaded_file()`, and disable execution in the upload directory.
