@@ -90,11 +90,20 @@
 - It runs when execution reaches that line.
 - It treats the file as data and doesn't run it as PHP code, unlike `require` and `include`.
 - On failure, it returns `false`. A missing file also causes a warning, but the script continues.
-- JSON or YAML can be used as alternatives that cannot contain executable codes as INI
+- JSON or YAML can be used as alternatives. Like INI, they are read as data and not run as PHP code
 
 ### `$_ENV`
 
-- Can be stored on OS, Webserver or in `.env` file (requires 3rd party package) and it is placed in `.gitignore` on git
+- A PHP superglobal array holding **environment variables**, which are `key = value` settings provided to the script from outside its code.
+    - Values are accessed by their key and are available everywhere in the script, including inside functions.
+- Variables can be set in the OS, the web server or a `.env` file.
+    - PHP doesn't load `.env` files automatically. A third-party package such as `vlucas/phpdotenv` is commonly used.
+    - `.env` should be listed in `.gitignore` so secrets aren't committed.
+- OS and web server variables are available when the script starts. `.env` values are available only after the package loads them.
+- `$_ENV` may be empty if `variables_order` in `php.ini` doesn't include `E`. `getenv()` can still read OS variables.
+- Values from the OS, web server or `.env` arrive as strings.
+- Accessing a missing key causes a warning and gives `null`, but the script continues.
+- A `.env` file inside the web root may be readable from a browser, so store it outside or block access.
 
 # Dates
 ---
