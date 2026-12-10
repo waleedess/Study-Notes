@@ -128,3 +128,13 @@
   
 
 ### `$_POST`
+
+- **Always attacker-controlled:** The body can be crafted with any tool, so every value needs validation and escaping.
+- **Body size and format:** Values arrive as strings, or as arrays for names like `items[]`. PHP only parses bodies with recognized content types (`application/x-www-form-urlencoded` and `multipart/form-data`). JSON bodies don't populate `$_POST`, so apps that read `php://input` directly bypass this parsing.
+- **Limits:** `post_max_size` and `max_input_vars` in `php.ini` cap the request size and number of fields. Exceeding them can silently truncate the data, which can cause logic bugs in validation.
+- **CSRF:** Form submissions can be forged from another site unless the app checks a CSRF token. SameSite cookie settings help but shouldn't be the only defense.
+- **SQL injection, XSS, and command injection:** The same sinks that affect `$_GET` apply here, and attackers often find them in login forms, search boxes, and comment fields.
+- **Mass assignment:** Passing all of `$_POST` into a database update or object constructor can let attackers set fields the form never exposed, such as `is_admin=1`. Whitelist the fields you accept.
+- **Type juggling:** Comparing values with loose operators (`==`) can cause unexpected matches, for example when a password field is sent as an array and compared in a way that behaves unexpectedly. Use strict comparison (`===`) and check types first.
+- **Logging and storage:** Passwords and tokens sent through `$_POST` shouldn't be written to logs or error messages.
+- **Safer handling:** Use `filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL)`, check that each value is a string, and reject unexpected keys.
