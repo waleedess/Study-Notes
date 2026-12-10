@@ -161,3 +161,18 @@
   
 
 ### `$_COOKIES`
+
+- It's read-only in this sense: the server sets cookies with `setcookie()`, but the client can send anything it wants.
+- **Always attacker-controlled:** Any cookie value can be edited in the browser or in Burp, so treat every value as untrusted, including ones your app set earlier.
+- **Setting cookies:** `setcookie()` must be called before any output is sent, or PHP raises a "headers already sent" warning and the cookie is dropped.
+- **Cookie flags:** Use `Secure` so the cookie only travels over HTTPS, `HttpOnly` so JavaScript can't read it, and `SameSite=Lax` or `Strict` to limit cross-site sending. Pass them as an array: `setcookie('name', $value, ['expires' => time()+3600, 'path' => '/', 'secure' => true, 'httponly' => true, 'samesite' => 'Strict']);`
+- **Missing flags:** A cookie without `HttpOnly` can be stolen by XSS through `document.cookie`. A cookie without `Secure` can leak over plain HTTP.
+- **Sensitive data in cookies:** Anything stored in a cookie is visible to the user and can be modified. Don't store roles, prices, or user IDs that the server trusts without checking.
+- **Signing and encryption:** If you must store state in a cookie, sign it with an HMAC using a server-side secret, or encrypt it, and verify it on every request. Unsigned values can be forged.
+- **Insecure deserialization:** Storing PHP-serialized objects in cookies and calling `unserialize()` on them can lead to object injection. Use JSON instead, or better, keep the data in `$_SESSION`.
+- **Cookie injection and tossing:** Subdomains can set cookies for the parent domain, so a compromised subdomain can overwrite or plant cookies the main site trusts. Set `Domain` only when you need it.
+- **Cookie tossing and shadowing:** Two cookies with the same name but different paths or domains can make the app read the attacker's version. Be careful when the app reads `$_COOKIE` by name.
+- **Injection through cookie values:** Cookies reach SQL queries, HTML output, and file paths just like `$_GET`, so they need the same validation and escaping.
+- **Cookie size:** Browsers limit cookies to about 4 KB each, and servers have header size limits. Oversized cookies can break requests, which can be used for denial-of-service against a specific user.
+- **Name and value encoding:** PHP URL-decodes cookie values and replaces dots and spaces in names with underscores, the same as with `$_GET`.
+- **Safer handling:** Set all three flags, keep sensitive state server-side in `$_SESSION`, sign any cookie you rely on, and validate values before use.
