@@ -34,16 +34,7 @@
 
 # Sessions & Cookies
 ---
-
-| Sessions           | Cookies                                     |
-| ------------------ | ------------------------------------------- |
-| Server-side stored | Browser stored                              |
-|                    | Manages session, Personalization & Tracking |
-|                    | Easily manipulated by hackers               |
-## Sessions & Cookies
-
-HTTP is stateless, so sessions and cookies let the server remember who you are.
-
+>HTTP is stateless, so sessions and cookies let the server remember who you are.
 **Flow:** Login → server creates a session → sends `Set-Cookie: SESSIONID=abc123` → browser returns `Cookie: SESSIONID=abc123` on each matching request → server looks up the session.
 
 |                | Sessions                                        | Cookies                                                         |
