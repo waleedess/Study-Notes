@@ -233,3 +233,16 @@
 - **Cookie size:** Browsers limit cookies to about 4 KB each, and servers have header size limits. Oversized cookies can break requests, which can be used for denial-of-service against a specific user.
 - **Name and value encoding:** PHP URL-decodes cookie values and replaces dots and spaces in names with underscores, the same as with `$_GET`.
 - **Safer handling:** Set all three flags, keep sensitive state server-side in `$_SESSION`, sign any cookie you rely on, and validate values before use.
+
+### `$_ENV`
+
+- **What it is:** `$_ENV` is an associative array of environment variables passed to the PHP process by the operating system or web server, such as `PATH`, database credentials, or API keys set at deploy time.
+- **Often empty:** It's only populated if `variables_order` in `php.ini` includes `E`. Many default configurations leave it out, so `$_ENV` may be empty even when the environment has values. Use `getenv()` to read variables regardless of that setting.
+- **Not client-controlled:** Clients can't set these values through HTTP requests, so they're trustworthy in the sense that they come from the server's configuration.
+- **Still sensitive:** Anything in the environment can leak if the app exposes it, for example through `phpinfo()`, a debug page, or an error message that dumps `$_ENV`. These leaks often expose database passwords and cloud keys.
+- **Shared with child processes:** Environment variables are inherited by any process PHP launches with `exec()`, `shell_exec()`, or `proc_open()`. If user input reaches those calls, an attacker may be able to read or misuse the variables.
+- **Environment injection:** Some variables change how programs behave. `LD_PRELOAD`, `PATH`, and `PHP_INI_SCAN_DIR` are examples. If an attacker can influence them, they may run code. Keep these out of user-controlled input.
+- **Configuration leakage through `.env` files:** Many frameworks load variables from a `.env` file. If that file is in the web root or served by a misconfigured server, its secrets are exposed. Check that it's blocked from direct access.
+- **Differences from `$_SERVER`:** `$_SERVER` also includes environment variables, but it adds request data, so headers and paths are mixed in with server configuration.
+- **Safer handling:** Store secrets in the environment rather than in code, keep `.env` outside the web root, disable `phpinfo()` and debug output on production, and don't pass environment values into shell commands.
+
