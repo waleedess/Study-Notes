@@ -92,12 +92,12 @@
 - `php.ini`
 	- PHP's main settings file, also written in INI format.
 	- PHP reads it automatically at startup, so you don't need `parse_ini_file` to apply it.
-	- Its settings control how PHP behaves. For example, `variables_order` decides which superglobals are filled when a script starts, such as `$_GET` (`G`) and `$_POST` (`P`).
+	- Its settings control how PHP behaves. For example, `variables_order` decides which superglobals are filled when a script starts, such as:`E` → `$_ENV`, `G` → `$_GET`, `P` → `$_POST`, `C` → `$_COOKIE`, `S` → `$_SERVER`
 		- If a letter is missing, PHP doesn't fill that array.
 	=> `; php.ini`
 		`variables_order = "GPCS"`
 		`display_errors = Off`
-		-> Can handle GET,POST,
+		-> Can handle `GET, POST, COOKIE, SERVER`
 - On failure, it returns `false`. A missing file also causes a warning, but the script continues.
 - JSON or YAML can be used as alternatives. Like INI, they are read as data and not run as PHP code
 
