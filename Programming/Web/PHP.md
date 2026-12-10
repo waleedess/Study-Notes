@@ -94,7 +94,7 @@
 
 ### `$_ENV`
 
-- Can be stored on OS, Webserver or in `.env` file (requires 3rd party package) and i
+- Can be stored on OS, Webserver or in `.env` file (requires 3rd party package) and it is placed in `.gitignore` on git
 
 # Dates
 ---
