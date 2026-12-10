@@ -33,8 +33,7 @@
               "title": "PHPLearningMindMap"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -113,7 +112,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Programming/Web/PHPLearningMindMap.md",
+                "file": "Programming/Web/PHP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,10 +203,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "ae8338d2cac1bfa5",
+  "active": "39cc9c329f35b9a0",
   "lastOpenFiles": [
-    "Programming/Web/PHP.md",
     "Programming/Web/PHPLearningMindMap.md",
+    "Programming/Web/PHP.md",
     "CSEC/Domains/Web/HTTP Methods & Sessions.md",
     "CSEC/Domains/Web/XSS.md",
     "Awakening from the meaning crisis/3.md",
