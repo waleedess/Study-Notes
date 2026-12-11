@@ -17,6 +17,7 @@
 >I never ask patients to use Active Love because it’s the right thing to do. I tell them to use it because it’s in their self-interest. I remind them that they don’t want to live in a state of rage—ever; not because it’s bad, but because it’s painful and debilitating. Morality is important. But there are always times when it isn’t strong enough to motivate us. At those times, you have to find something that acts as a more powerful motivator: your own self-interest
 
 >"When your goal is generating Outflow, no matter what the circumstances, it helps to think of it as a substance, like water. If you work at a car wash, your job is to hose down each car completely. It doesn’t matter whether the car belongs to a saint or your worst enemy—your job is to spray water on each car equally"
+
 ### The Tool
 ---
 ###### Overview
@@ -26,7 +27,8 @@
 >
  Follow the love as it leaves your chest. When it enters the other person at their solar plexus, don’t just watch. Feel it enter. This will give you the sense you’re completely at one with them. Now relax—you’ll feel yourself again surrounded by infinite love, which will return to you all the energy you gave away. You’ll feel filled up and at peace.
 
-###### Steps:
+###### Steps
+--- 
 0. **Image:** Look at a photo of just them for a few seconds, then close your eyes and sense them in front of you. A blurry outline or just their name is enough. If there's no photo, or you're out somewhere, skip the photo.
 	- seeing the other person’s face, even in your imagination, can reinforce your rage and make it impossible to generate love. If you find this happening to you, try this simple technique: when you	use the tool, see the other person without a face. A face is the most identifiable aspect of a person. A body without a face could belong to anyone. When you penetrate the person with love, see only his trunk and aim the energy right at his solar plexus.
 1. **Concentration:** Feel warm, loving energy all around you, and draw it into your heart.
@@ -35,22 +37,26 @@
 4. Repeat as needed. The feeling should get much weaker, though it **may not reach zero**.
 
 
-###### Uses:
-
-**1. Main use: getting out of the Maze**
-
-- When someone has wronged me and I can't stop thinking about them.
-
-**2. Other uses**
-
-- Self-control: when my temper is about to blow.
-- Assertiveness: before or during a confrontation with a difficult person.
-- Acceptance: when someone's flaws keep bothering me.
-
-### **Emotional first aid: use it when I feel**
+###### Uses
 ---
-- **Maze**: resentment, revenge fantasies, blame
-- **Self-control**: anger, feeling disrespected
-- **Acceptance**: jealousy, feeling replaced, feeling forgotten, obsessive curiosity
+1. Main use: getting out of the Maze
+	- When someone has wronged me and I can't stop thinking about them.
+
+2. Other uses
+	- Self-control: when my temper is about to blow.
+	- Assertiveness: before or during a confrontation with a difficult person.
+	- Acceptance: when someone's flaws keep bothering me.
 
 **Remember:** if one person keeps taking over my head, use Active Love.
+
+### **Emotional first aid**
+---
+![[Pasted image 20261211181311.png|306]]
+1. Name the feeling: "i am feeling x, y & z"
+	- **Maze**: resentment, revenge fantasies, blame
+	- **Self-control**: anger, feeling disrespected
+	- **Acceptance**: jealousy, feeling replaced, feeling forgotten, obsessive curiosity
+2. Recognize the impulse: "i want to.."
+3. Use the active tool to redirect attention away from resentment and toward acceptance
+4. Choose an action
+
