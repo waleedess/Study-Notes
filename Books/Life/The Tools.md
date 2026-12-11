@@ -24,3 +24,9 @@
  Follow the love as it leaves your chest. When it enters the other person at their solar plexus, don’t just watch. Feel it enter. This will give you the sense you’re completely at one with them. Now relax—you’ll feel yourself again surrounded by infinite love, which will return to you all the energy you gave away. You’ll feel filled up and at peace.
 
 ###### Steps
+
+0. **Image:** Look at a photo of just them for a few seconds, then close your eyes and sense them in front of you. A blurry outline or just their name is enough. If there's no photo, or you're out somewhere, skip the photo.
+	- 
+1. **Concentration:** Feel warm, loving energy all around you, and draw it into your heart.
+2. **Transmission:** Send all of it from your chest toward that image of them.
+3. **Penetration:** Feel it go into them, as if you're connected for a moment. Then relax.
