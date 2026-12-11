@@ -4,7 +4,7 @@
 
 ### Highlights
 ---
-> Active love is not about forgiveness. It is all about accepting mistreatment.
+> Active Love is not about forgiveness or putting up with mistreatment. It's about freeing myself from the Maze.
 
 > We’re trapped because of a universal human expectation that the world will treat us fairly. This is a cherished, childish assumption—“If I’m good, the world will be good to me.”
 
@@ -32,9 +32,25 @@
 1. **Concentration:** Feel warm, loving energy all around you, and draw it into your heart.
 2. **Transmission:** Send all of it from your chest toward that image of them.
 3. **Penetration:** Feel it go into them, as if you're connected for a moment. Then relax, and you’ll feel all the energy you gave away returned to you.
-4. Redo it as much as needed remembering that this should decrease as much possible maybe zero but potentially not supposingly 
+4. Repeat as needed. The feeling should get much weaker, though it **may not reach zero**.
 
 
 ###### Uses:
 
- 
+**1. Main use: getting out of the Maze**
+
+- When someone has wronged me and I can't stop thinking about them.
+
+**2. Other uses**
+
+- Self-control: when my temper is about to blow.
+- Assertiveness: before or during a confrontation with a difficult person.
+- Acceptance: when someone's flaws keep bothering me.
+
+### **Emotional first aid: use it when I feel**
+---
+- **Maze**: resentment, revenge fantasies, blame
+- **Self-control**: anger, feeling disrespected
+- **Acceptance**: jealousy, feeling replaced, feeling forgotten, obsessive curiosity
+
+**Remember:** if one person keeps taking over my head, use Active Love.
