@@ -6,14 +6,17 @@
 ---
 > Active love is not about forgiveness. It is all about accepting mistreatment.
 
-
 > We’re trapped because of a universal human expectation that the world will treat us fairly. This is a cherished, childish assumption—“If I’m good, the world will be good to me.”
 
 > As long as you insist that life treat you fairly, when someone wrongs you you’ll demand that the scales of justice be balanced immediately. You’ll dig in your heels and refuse to budge until this happens. This is why the Maze almost always involves fantasies of revenge or restitution. You’re engaged in a futile attempt to restore fairness to your world
 
 > As long as you’re in the Maze, you still need something from the person who wronged you
 
+>When you’re in a self-righteous rage, it feels like you shouldn’t send love to the person who put you in that state.
 
+>I never ask patients to use Active Love because it’s the right thing to do. I tell them to use it because it’s in their self-interest. I remind them that they don’t want to live in a state of rage—ever; not because it’s bad, but because it’s painful and debilitating. Morality is important. But there are always times when it isn’t strong enough to motivate us. At those times, you have to find something that acts as a more powerful motivator: your own self-interest
+
+>"When your goal is generating Outflow, no matter what the circumstances, it helps to think of it as a substance, like water. If you work at a car wash, your job is to hose down each car completely. It doesn’t matter whether the car belongs to a saint or your worst enemy—your job is to spray water on each car equally"
 ### The Tool
 ---
 ###### Overview
@@ -23,8 +26,7 @@
 >
  Follow the love as it leaves your chest. When it enters the other person at their solar plexus, don’t just watch. Feel it enter. This will give you the sense you’re completely at one with them. Now relax—you’ll feel yourself again surrounded by infinite love, which will return to you all the energy you gave away. You’ll feel filled up and at peace.
 
-###### Steps
-
+###### Steps:
 0. **Image:** Look at a photo of just them for a few seconds, then close your eyes and sense them in front of you. A blurry outline or just their name is enough. If there's no photo, or you're out somewhere, skip the photo.
 	- 
 1. **Concentration:** Feel warm, loving energy all around you, and draw it into your heart.
