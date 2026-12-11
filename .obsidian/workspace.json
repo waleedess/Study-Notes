@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Books/Cybersecurity/Hacking APIs.md",
+                "file": "Books/Life/The Tools.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hacking APIs"
+              "title": "The Tools"
             }
           }
         ]
@@ -193,6 +193,7 @@
   },
   "active": "989e4e14bb6062ff",
   "lastOpenFiles": [
+    "Books/Cybersecurity/Hacking APIs.md",
     "Books/Life/The Tools.md",
     "Pasted image 20261211181311.png",
     "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
