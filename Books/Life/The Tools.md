@@ -28,7 +28,8 @@
 
 ###### Steps:
 0. **Image:** Look at a photo of just them for a few seconds, then close your eyes and sense them in front of you. A blurry outline or just their name is enough. If there's no photo, or you're out somewhere, skip the photo.
-	- 
+	- seeing the other person’s face, even in your imagination, can reinforce your rage and make it impossible to generate love. If you find this happening to you, try this simple technique: when you	use the tool, see the other person without a face. A face is the most identifiable aspect of a person. A body without a face could belong to anyone. When you penetrate the person with love, see only his trunk and aim the energy right at his solar plexus.
+
 1. **Concentration:** Feel warm, loving energy all around you, and draw it into your heart.
 2. **Transmission:** Send all of it from your chest toward that image of them.
-3. **Penetration:** Feel it go into them, as if you're connected for a moment. Then relax.
+3. **Penetration:** Feel it go into them, as if you're connected for a moment. Then relax, and you’ll feel all the energy you\ngave away returned to you.
