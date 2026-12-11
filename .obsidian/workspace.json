@@ -11,14 +11,12 @@
             "id": "989e4e14bb6062ff",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Books/Life/The Tools.md",
-                "mode": "source",
-                "source": false
+                "file": "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md"
               },
-              "icon": "lucide-file",
-              "title": "The Tools"
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-10 21.47.12.excalidraw"
             }
           }
         ]
@@ -193,9 +191,10 @@
   },
   "active": "989e4e14bb6062ff",
   "lastOpenFiles": [
-    "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
     "Programming/DB/MySQL.md",
     "Programming/DB/SQL.md",
+    "Books/Life/The Tools.md",
+    "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
     "Programming/Web/CurrentLearningMindMap.md",
     "Programming/Web/PHP.md",
     "Awakening from the meaning crisis/Drawing 2026-12-09 17.12.47.excalidraw.md",
@@ -223,7 +222,6 @@
     "Programming/Web/JS.Info.md",
     "SS/Pasted image 20261120145210.png",
     "Uni/Web Dev/Lectures.md",
-    "Books/Life/The Tools.md",
     "Books/Life",
     "Pasted image 20261022204118.png",
     "Pasted image 20261022203715.png",
