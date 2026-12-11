@@ -51,12 +51,12 @@
 
 ### **Emotional first aid**
 ---
-![[Pasted image 20261211181311.png|306]]
+
 1. Name the feeling: "i am feeling x, y & z"
 	- **Maze**: resentment, revenge fantasies, blame
 	- **Self-control**: anger, feeling disrespected
 	- **Acceptance**: jealousy, feeling replaced, feeling forgotten, obsessive curiosity
 2. Recognize the impulse: "i want to.."
-3. Use the active tool to redirect attention away from resentment and toward acceptance
+3. Use the active tool to redirect attention away from **MAZE** (resentment) and toward **OUTFLOW** (acceptance)![[Pasted image 20261211181311.png|355]]
 4. Choose an action
 
