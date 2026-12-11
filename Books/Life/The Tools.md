@@ -33,4 +33,8 @@
 2. **Transmission:** Send all of it from your chest toward that image of them.
 3. **Penetration:** Feel it go into them, as if you're connected for a moment. Then relax, and you’ll feel all the energy you gave away returned to you.
 4. Redo it as much as needed remembering that this should decrease as much possible maybe zero but potentially not supposingly 
+
+
+###### Uses:
+
  
