@@ -11,12 +11,14 @@
             "id": "989e4e14bb6062ff",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md"
+                "file": "Books/Life/The Tools.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-10 21.47.12.excalidraw"
+              "icon": "lucide-file",
+              "title": "The Tools"
             }
           }
         ]
@@ -191,8 +193,8 @@
   },
   "active": "989e4e14bb6062ff",
   "lastOpenFiles": [
-    "Programming/DB/MySQL.md",
     "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
+    "Programming/DB/MySQL.md",
     "Programming/DB/SQL.md",
     "Programming/Web/CurrentLearningMindMap.md",
     "Programming/Web/PHP.md",
