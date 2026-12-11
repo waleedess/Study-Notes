@@ -1,5 +1,25 @@
 # 1. Reversal of Desire: Forward Motion
 
+### Highlights
+---
+> *(add your highlights from the book here)*
+
+### The Tool
+---
+###### Overview
+>We avoid painful things to stay inside our Comfort Zone, and our life gets smaller. This tool reverses the desire to avoid pain into a desire to move through it, which puts you into Forward Motion.
+
+###### Steps
+---
+0. **Image:** Picture the pain you're avoiding (embarrassment, rejection, failure) as a cloud in front of you.
+1. **Bring it on:** Silently shout "Bring it on!" and move into the cloud.
+2. **I love pain:** Inside it, silently shout "I love pain!" and keep moving until you feel one with it.
+3. **Pain sets me free:** Feel the cloud spit you out. Say "Pain sets me
+
+---
+---
+---
+
 # 2. Active Love: Outflow
 
 ### Highlights
@@ -60,3 +80,6 @@
 3. Use the active tool to redirect attention away from **MAZE** (resentment) and toward **OUTFLOW** (acceptance)![[Pasted image 20261211181311.png|355]]
 4. Choose an action
 
+---
+---
+----
