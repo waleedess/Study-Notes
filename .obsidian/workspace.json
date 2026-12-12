@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "3717e2a7d2b66174",
+        "id": "59767ea26e407a58",
         "type": "tabs",
         "children": [
           {
-            "id": "989e4e14bb6062ff",
+            "id": "ae7bac0729b1ce90",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-10 21.47.12.excalidraw"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -81,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 315.5,
-    "collapsed": true
+    "width": 315.5
   },
   "right": {
     "id": "552829f336158739",
@@ -189,12 +186,12 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "989e4e14bb6062ff",
+  "active": "ae7bac0729b1ce90",
   "lastOpenFiles": [
+    "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
     "Books/Life/The Tools.md",
     "Books/Cybersecurity/Hacking APIs.md",
     "Pasted image 20261211181311.png",
-    "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
     "Programming/DB/MySQL.md",
     "Programming/DB/SQL.md",
     "Programming/Web/CurrentLearningMindMap.md",
