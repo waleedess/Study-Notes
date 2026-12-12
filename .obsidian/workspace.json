@@ -11,10 +11,12 @@
             "id": "68baafbe6b51965a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "excalidraw",
+              "state": {
+                "file": "Programming/Web/CurrentLearningMindMap.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "CurrentLearningMindMap"
             }
           }
         ]
@@ -79,7 +81,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 315.5
+    "width": 315.5,
+    "collapsed": true
   },
   "right": {
     "id": "552829f336158739",
