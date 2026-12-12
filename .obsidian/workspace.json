@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "59767ea26e407a58",
+        "id": "37ce4e253b2a2a28",
         "type": "tabs",
         "children": [
           {
-            "id": "ae7bac0729b1ce90",
+            "id": "68baafbe6b51965a",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -186,13 +186,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "ae7bac0729b1ce90",
+  "active": "68baafbe6b51965a",
   "lastOpenFiles": [
+    "Programming/DB/MySQL.md",
     "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
     "Books/Life/The Tools.md",
     "Books/Cybersecurity/Hacking APIs.md",
     "Pasted image 20261211181311.png",
-    "Programming/DB/MySQL.md",
     "Programming/DB/SQL.md",
     "Programming/Web/CurrentLearningMindMap.md",
     "Programming/Web/PHP.md",
