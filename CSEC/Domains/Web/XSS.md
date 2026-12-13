@@ -19,6 +19,7 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 	- Map: Code → Server ==reflects== into response → User's browser
 	- Victim Interaction: Click on the malicious links of script-embedded page
 	- Victim Range: Only users who opens the exact malicious link
+	  ![[Pasted image 20261214013958.png|181]]
 
 2. ==🔴Stored==
    
