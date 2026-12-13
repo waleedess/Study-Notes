@@ -41,6 +41,7 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 	- Both a “source”:`window.location.hash` and a “sink”:`document.write` must be present in the browser DOM. Generally, the source is a DOM object capable of storing text, and the sink is a DOM API capable of executing a script stored as text. Because DOM XSS never touches a server, it is nearly impossible to detect with static analysis tools or any other type of popular scanner
 
 5. Mutation - MXSS
+	- At its core, mXSS functions by making use of filter-safe payloads that eventually mutate into unsafe payloads after they have passed filtration
 	- Payload looks safe/sanitized at input, but the browser's HTML parser rewrites it into something dangerous when the DOM re-parses already-inserted content (e.g. via `innerHTML`)
 	- Map: Code → Sanitizer passes it as safe → Browser's own parsing/serialization mutates it → Executes
 	- Victim Interaction: Least, same as Stored, since it fires on normal render
