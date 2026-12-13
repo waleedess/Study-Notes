@@ -25,12 +25,14 @@
             "id": "5802279b2e012007",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Programming/Web/Drawing 2026-12-13 03.33.29.excalidraw.md"
+                "file": "CSEC/Domains/Web/XSS.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-13 03.33.29.excalidraw"
+              "icon": "lucide-file",
+              "title": "XSS"
             }
           }
         ],
@@ -206,8 +208,10 @@
   },
   "active": "5802279b2e012007",
   "lastOpenFiles": [
-    "Programming/Web/JS.Info.md",
+    "Pasted image 20261214013310.png",
+    "Books/Cybersecurity/Bug Bounty Bootcamp.md",
     "Programming/Web/Drawing 2026-12-13 03.33.29.excalidraw.md",
+    "Programming/Web/JS.Info.md",
     "Programming/Web/CurrentLearningMindMap.md",
     "Programming/DB/MySQL.md",
     "Programming/DB/Drawing 2026-12-10 21.47.12.excalidraw.md",
@@ -231,12 +235,10 @@
     "Awakening from the meaning crisis",
     "CSEC/Tools/Burp Suite.md",
     "CSEC/Tools/Tools Map.canvas",
-    "Books/Cybersecurity/Bug Bounty Bootcamp.md",
     "Programming/Web/CSS.md",
     "2026-11-06.md",
     "CCNA/JeremyIT/Subnetting (13-15)/CIDR.md",
     "CCNA/JeremyIT/Subnetting (13-15)/Notes.md",
-    "CCNA/JeremyIT/Subnetting (13-15)/Special-Use Networks.md",
     "SS/Pasted image 20261120145210.png",
     "Books/Life",
     "Pasted image 20261022204118.png",

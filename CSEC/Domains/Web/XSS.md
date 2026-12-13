@@ -21,10 +21,11 @@ A mechanism implemented in modern web browsers that stops Websites from reading 
 	- Victim Range: Only users who opens the exact malicious link
 
 2. ==🔴Stored==
+   
 	- Input is permanently stored on a server and retrieved/rendered unsafely
 	- Map: Code -> Application server's ==Database== -> Victim User
 	- Victim Interaction: ==🔴Least==, View a page & every time a user access the XSS executes in their browser
-	- Victim Range: ==🔴Any visitor== 
+	- Victim Range: ==🔴Any visitor== ![[Pasted image 20261214013310.png|363]]
 
 3. Blind 
 	- Stored XSS that is executed in another part of the application e.g. sending message to support staff. Not being sanitized in rendering to admin's page with same least victim interaction needed
